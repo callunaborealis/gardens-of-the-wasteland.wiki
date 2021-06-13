@@ -15,6 +15,9 @@ config/maps.txt
 - Add map import statements in `_maps\_basemap.dm` as `#include "map_files\XXX\Map1.dmm"` and so on
 
 ## New Yuma
+
+![Image of new Yuma](https://i.imgur.com/m8xSrzN.png)
+
 ### Aims
 - Ground up map creation
 - Use lore and history to guide map creation.
